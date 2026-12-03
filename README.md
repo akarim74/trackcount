@@ -15,7 +15,7 @@ The project covers containerisation, Docker Compose, service discovery, persiste
 
 ### Demo video
 
-[▶ Watch the TrackCount demo](https://github.com/user-attachments/assets/1355056b-3e23-42e2-92a5-ae51ec11960e)
+https://github.com/user-attachments/assets/1355056b-3e23-42e2-92a5-ae51ec11960e
 
 The demo walks through the Home, About and Count pages, showing the shared counter and responding Flask container hostname. The video is stored in the repository so the link works on GitHub after the files are pushed.
 
