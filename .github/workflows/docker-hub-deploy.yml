@@ -5,7 +5,7 @@ jobs:
   build-and-push:
     runs-on: ubuntu-latest
 
-  steps:
+    steps:
       - name: Checkout Repository
         uses: actions/checkout@v7
 
