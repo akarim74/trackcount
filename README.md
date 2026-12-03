@@ -1,4 +1,4 @@
-# TrackCount - Docker Multi-Container Application
+# TrackCount — Docker Multi-Container Application
 
 ## 1. Project Overview
 
@@ -12,11 +12,21 @@ The application consists of three services:
 
 The project covers containerisation, Docker Compose, service discovery, persistent storage, environment variables, load balancing, and Jinja2-based frontend integration.
 
+**Pages:** [Home](http://localhost:8080/) · [About](http://localhost:8080/about) · [Count](http://localhost:8080/count)
+
 ### Demo video
 
 [▶ Watch the TrackCount demo](https://github.com/user-attachments/assets/1355056b-3e23-42e2-92a5-ae51ec11960e)
 
 The demo walks through the Home, About and Count pages, showing the shared counter and responding Flask container hostname. The video is stored in the repository so the link works on GitHub after the files are pushed.
+
+## Continuous Integration and Delivery (CI/CD)
+
+TrackCount incorporates an automated GitHub Actions pipeline that builds, tags and publishes the Flask application image to Docker Hub on every push. Docker Compose now consumes `akarim74/trackcount:latest` instead of building Flask locally. The local deployment remains manual.
+
+[View the CI/CD implementation and testing documentation](README-CICD.md) · [Docker Hub image](https://hub.docker.com/r/akarim74/trackcount)
+
+The implementation and testing sections below document the original local-build phase of the project, before CI/CD was introduced.
 
 ## 2. Application Architecture
 
