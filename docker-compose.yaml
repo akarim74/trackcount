@@ -3,9 +3,7 @@
 
   services:
     flask:
-      build:
-        context: .
-        dockerfile: flask-dockerfile
+      image: akarim74/trackcount:latest
       depends_on:
         - redis
       environment:
