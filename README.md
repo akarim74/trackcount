@@ -1,5 +1,4 @@
-# TrackCount — Docker Multi-Container Application
-
+# TrackCount → Docker Multi-Container Application
 ## 1. Project Overview
 
 **TrackCount** is a three-page Flask web application that demonstrates how to build and manage a multi-container application using Docker and Docker Compose. Visitors can explore the architecture and increment a shared visit counter, while the Count page identifies the Flask container serving each request.
